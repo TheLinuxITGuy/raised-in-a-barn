@@ -3,7 +3,7 @@
 > *"Were you raised in a barn?! Turn that computer off when you're done with it!"*
 > — every parent, forever
 
-Kids will play on a computer for six hours straight, then walk away from it mid-sentence and leave it running until the heat death of the universe.
+Kids will play on a computer for six hours straight, then walk away from it mid-sentence and leave it running all night.
 
 You could ask them to shut it down. You could ask them **again**. Or you could let systemd do the parenting.
 
